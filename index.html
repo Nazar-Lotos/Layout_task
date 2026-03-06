@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GL.ua — Розробка та підтримка сайтів</title>
+  <link rel="stylesheet" href="scss/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">
+        <img src="assets/images/logo.png" alt="GL.ua" />
+      </a>
+      <nav class="header__nav">
+        <a href="#">Чому ми?</a>
+        <span class="header__sep">|</span>
+        <a href="#">Партнери</a>
+        <span class="header__sep">|</span>
+        <a href="#">Благодійність</a>
+        <span class="header__sep">|</span>
+        <a href="#">Про нас</a>
+        <span class="header__sep">|</span>
+        <a href="#">Drupal</a>
+      </nav>
+      <div class="header__right">
+        <div class="header__socials">
+          <a href="#" class="header__social header__social--fb">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="header__social header__social--ig">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
+          </a>
+          <a href="#" class="header__social header__social--vi">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.03 2 11c0 2.85 1.37 5.4 3.5 7.12V22l3.5-2c.96.27 1.97.41 3 .41 5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
+          </a>
+        </div>
+        <div class="header__contact">
+          <span class="header__hours">Пн-Пт з 10 до 18</span>
+          <a href="tel:0800759759" class="header__phone">0 (800) 759-759 <span class="header__phone-arrow">&#8964;</span></a>
+        </div>
+      </div>
+      <button class="header__burger" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="heroSection">
+    <div class="hero__slides">
+
+      <div class="hero__slide hero__slide--active">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="hero__pretitle">Вебстудія №1 з розробки сайтів</p>
+            <h1 class="hero__title">Приєднуйтесь<br>до нашої IT-команди</h1>
+            <p class="hero__desc">Відкрийте нові перспективи кар'єрного зростання, приєднавшись до нашої<br>інноваційної IT-команди, яка відкриває двері до безмежних можливостей</p>
+            <a href="#" class="btn btn--yellow">Спробуй свої сили</a>
+          </div>
+          <div class="hero__img">
+            <img src="assets/images/hero-person.png" alt="IT illustration" />
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__slide">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="hero__pretitle">Вебстудія №1 з розробки сайтів</p>
+            <h1 class="hero__title">Розробляємо сайти<br>будь-якої складності</h1>
+            <p class="hero__desc">Від лендінгу до корпоративного порталу — ми реалізуємо<br>будь-які ідеї швидко та якісно</p>
+            <a href="#" class="btn btn--yellow">Замовити сайт</a>
+          </div>
+          <div class="hero__img">
+            <img src="assets/images/hero-bg.png" alt="Web illustration" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero__dots" id="heroDots">
+      <button class="hero__dot hero__dot--active" data-slide="0"></button>
+      <button class="hero__dot" data-slide="1"></button>
+      <button class="hero__dot" data-slide="2"></button>
+      <button class="hero__dot" data-slide="3"></button>
+      <button class="hero__dot" data-slide="4"></button>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <a href="#stages">Дізнатися більше</a>
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- ========== STAGES ========== -->
+  <section class="stages" id="stages">
+    <div class="container stages__top">
+      <h2 class="stages__title">Етапи перевірки<br>тестового завдання!</h2>
+      <p class="stages__subtitle">Ми цінуємо ваш час, тому оперативно перевіряємо<br>тестові роботи вручну, гарантуючи якісну оцінку.</p>
+    </div>
+    <div class="container stages__body">
+      <div class="stages__left">
+        <div class="stages__card-wrap">
+        <div class="stages__card">
+          <div class="stages__card-stars">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" fill="#5B2EE6"/></svg>
+            <svg width="14" height="14" viewBox="0 0 18 18" fill="none"><path d="M9 1l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" fill="#5B2EE6"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" fill="#5B2EE6"/></svg>
+          </div>
+          <p>Хоча тестові завдання <strong>приймає бот</strong>, їх перевіряють <strong>реальні люди</strong> – твої майбутні колеги з відділу, до якого ти подаєш резюме. Якщо робота підходить, саме команда обирає тебе та <strong>допомагатиме під час стажування</strong>.</p>
+        </div>
+        </div>
+      </div>
+      <div class="stages__right">
+        <div class="stages__sparkles">
+          <svg class="sparkle" width="36" height="36" viewBox="0 0 36 36" fill="none"><path d="M18 0l2.8 15.2L36 18l-15.2 2.8L18 36l-2.8-15.2L0 18l15.2-2.8z" fill="#5B2EE6"/></svg>
+          <svg class="sparkle sparkle--sm" width="24" height="24" viewBox="0 0 36 36" fill="none"><path d="M18 0l2.8 15.2L36 18l-15.2 2.8L18 36l-2.8-15.2L0 18l15.2-2.8z" fill="#5B2EE6"/></svg>
+          <svg class="sparkle" width="30" height="30" viewBox="0 0 36 36" fill="none"><path d="M18 0l2.8 15.2L36 18l-15.2 2.8L18 36l-2.8-15.2L0 18l15.2-2.8z" fill="#5B2EE6"/></svg>
+        </div>
+        <div class="stages__emoji">
+          <img src="assets/images/party-emoji.gif" alt="Party emoji" />
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <p class="stages__note">Не дивуйся, якщо отримаєш відповідь вже за 5 хвилин після подачі або пізно вночі. Ми не працюємо за застарілими стандартами й перевіряємо тестові завдання у вільний час, навіть з особистих телефонів – усе для того, щоб ви швидше дізналися результат.</p>
+    </div>
+  </section>
+
+  <!-- ========== BEST COMPANY ========== -->
+  <section class="company" id="about">
+    <div class="container">
+      <div class="company__inner">
+        <div class="company__content">
+          <h2 class="company__title">Найкраща компанія<br>для роботи в IT <span class="company__gicon">&#9001;G&#9002;</span></h2>
+          <p class="company__lead"><strong>Вебстудія Глянець — команда, яка налічує понад 50 професіоналів</strong></p>
+          <p class="company__text">Наша компанія має власний офіс, хостинг, проводить навчання кадрів, здійснює контроль якості кожного проєкту.</p>
+          <p class="company__text">За час своєї роботи ми розробили сотні інтернет-магазинів, які працюють у всіх країнах світу, продаючи своїм замовникам тисячі товарів на добу.</p>
+          <p class="company__text">Глянець — це надійність. Перевірено досвідом!</p>
+          <div class="company__partners">
+            <div class="company__partner-badge">
+              <span>УКРАЇНА</span>
+              <span>ГРОМАД</span>
+            </div>
+            <div class="company__partner-alt">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L22 20H2L12 2Z" fill="#4DB8E8" stroke="#4DB8E8" stroke-width="1" />
+              </svg>
+              <div>
+                <strong>Alternative</strong>
+                <small>COMMERCE</small>
+              </div>
+            </div>
+            <div class="company__partner-helpdesk">HELPDESK&#9733;STAR</div>
+          </div>
+        </div>
+        <div class="company__photo">
+          <img src="assets/images/team-photo.png" alt="Команда Глянець" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="why" id="why">
+    <div class="container">
+      <h2 class="why__title">Чому ми?</h2>
+      <div class="why__deco why__deco--left">\</div>
+      <div class="why__deco why__deco--right">/</div>
+      <div class="why__grid">
+
+        <!-- Yellow column -->
+        <div class="why__col why__col--yellow">
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-4 4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h4>Постійне зростання надходжень</h4>
+              <p>В нашій компанії ми працюємо над тим, щоб надходження <strong>постійно зростали</strong>. Наша мета — допомогти вам досягти фінансового успіху.</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Вільний графік</h4>
+              <p>Ми розуміємо, що кожна людина має унікальні потреби та обставини, тому пропонуємо гнучкий режим роботи, який враховує <strong>індивідуальні вимоги</strong> та дозволяє пристосовуватися до них.</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Комфортний офіс</h4>
+              <p>Кожен співробітник матиме своє <strong>робоче місце і зручні зони відпочинку</strong>, що сприяють розслабленню та відновленню енергії. Використовуємо Starlink, тому завжди на зв'язку.</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Можливість працювати з дому в майбутньому</h4>
+              <p>Ми цінуємо баланс між роботою та особистим життям, тому передбачаємо гнучкий формат роботи для комфорту та ефективності.</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h4>Швидкий розвиток</h4>
+              <p>За короткий проміжок часу ти <strong>стаєш повноцінним веброзробником</strong> і тобі не важливо що то буде за макет, ти зможеш реалізувати все!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blue column -->
+        <div class="why__col why__col--blue">
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" stroke-linecap="round"/><path d="M18 3l1.5 1.5L21 3M18 6l1.5-1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Навички та підтримка</h4>
+              <p>Працюючи у нас ти будеш працювати з препроцесорами, шаблонізаторами, різними бібліотеками, Docker, Git і з усім цим ми <strong>тобі допоможемо розібратися</strong> і дамо можливість <strong>свої знання сповна реалізувати</strong>.</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Завжди є замовлення на роки вперед</h4>
+              <p>У нас є потік <strong>нових замовлень</strong>, тому щоразу ти зможеш спробувати реалізувати щось нове</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2l2 7h7l-5.5 4 2 7L12 16l-5.5 4 2-7L3 9h7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h4>Участь у стартапах</h4>
+              <p>У нашій компанії, яка налічує багато стартапів, ми надаємо учасникам розробки можливість <strong>отримати відсоток</strong> від прибутку. Також ти розберешся в Drupal API та зможеш писати <strong>свої модулі</strong></p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="1"/><path d="M8 20h8M12 18v2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Macbook та 22-дюймові монітори</h4>
+              <p>Ми забезпечуємо всіх виконавців <strong>сучасною технікою від Apple</strong>. Кожен співробітник отримує свій власний MacBook, що дозволяє працювати з надійним та потужним обладнанням.</p>
+            </div>
+          </div>
+          <div class="why__item">
+            <div class="why__icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Відпочинок на розваги</h4>
+              <p>Ми облаштували комфортні зони відпочинку на свіжому повітрі. Окрім цього, в офісі є <strong>PlayStation та VR-окуляри</strong>, тож під час перерви або після робочого дня завжди можна розважитися.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OFFICE SLIDER ========== -->
+  <!-- OFFICE PHOTOS -->
+  <section class="office">
+    <div class="container">
+      <img src="assets/images/office-photos.png" alt="Office photos" class="office__combined" />
+    </div>
+  </section>
+
+  <!-- ========== DRUPAL ========== -->
+  <section class="drupal">
+    <div class="container">
+      <h2 class="drupal__title">Наш вклад в Drupal</h2>
+      <div class="drupal__wrap">
+        <button class="drupal__btn drupal__btn--prev" id="drupalPrev">&#10094;</button>
+        <div class="drupal__cards">
+          <div class="drupal__card">
+            <div class="drupal__card-head">
+              <span class="drupal__flag">🇺🇦</span>
+              <strong>UKRAINE COMMUNITY</strong>
+            </div>
+            <h4>Ми зробили сайт спільноти drupal.org.ua</h4>
+            <p>Ми розуміємо, що кожна людина має унікальні потреби та обставини, тому пропонуємо гнучкий режим роботи, який враховує індивідуальні вимоги та дозволяє пристосовуватися.</p>
+          </div>
+          <div class="drupal__card drupal__card--active">
+            <div class="drupal__card-head drupal__card-head--white">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><circle cx="12" cy="12" r="10"/><path d="M8 12a4 4 0 008 0 4 4 0 00-8 0" fill="none" stroke="white" stroke-width="1.5"/></svg>
+              <strong>open source</strong>
+            </div>
+            <h4>Робимо вклад в Open Source</h4>
+            <p>Drupal – це не тільки широке міжнародне співтовариство, але й потужна технологія OpenSource. Наша команда створює публікує власні модулі та теми оформлення на Drupal.org.</p>
+          </div>
+          <div class="drupal__card drupal__card--outlined">
+            <div class="drupal__card-head">
+              <span>▲</span>
+              <strong>Alternative COMMERCE</strong>
+            </div>
+            <h4>Дали людям безкоштовно e-commerce платформу</h4>
+            <p>Alternative commerce - безкоштовний 100% готовий сайт-магазин на основі Drupal. Ви можете завантажити та почати робити покупки на своєму хостингу! Або за нашої підтримки та хостингу!</p>
+          </div>
+        </div>
+        <button class="drupal__btn drupal__btn--next" id="drupalNext">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CLIENTS ========== -->
+  <section class="clients">
+    <div class="container">
+      <h2 class="clients__title">З нами працюють:</h2>
+      <div class="clients__grid">
+        <div class="clients__item">TOYOTA</div>
+        <div class="clients__item">BRAVO AIRWAYS</div>
+        <div class="clients__item">АПТЕКА БАЖАЄМО</div>
+        <div class="clients__item">BOGOMOLETS clinic</div>
+        <div class="clients__item">CSD</div>
+        <div class="clients__item">МІСТО страхова</div>
+        <div class="clients__item">Momentum</div>
+        <div class="clients__item">NATUR BOUTIQUE</div>
+        <div class="clients__item">BIOPHARM</div>
+        <div class="clients__item">НАЦІОНАЛЬНА ОПЕРА</div>
+        <div class="clients__item">Palazzo d'Oro</div>
+        <div class="clients__item">EMC ELEGANT</div>
+        <div class="clients__item">ANTIN.SHOW</div>
+        <div class="clients__item">VFC spare parts</div>
+      </div>
+      <p class="clients__more">… і ще тисячі брендів</p>
+    </div>
+  </section>
+
+  <!-- ========== CHARITY / ZSU ========== -->
+  <section class="charity">
+    <div class="container">
+      <h2 class="charity__title">Ми допомагаємо ЗСУ разом!</h2>
+      <p class="charity__desc">Наша команда <strong>активно підтримує захисників України</strong>, перераховуючи частину прибутку на потреби ЗСУ. Ми пишаємося тим, що можемо бути частиною великої справи – допомогти тим, хто бореться за нашу свободу та безпеку. <strong>Разом ми сильніші.</strong></p>
+      <div class="charity__stats">
+        <div class="charity__amount">
+          <small>Нами було пожертвувано близько:</small>
+          <div class="charity__num"><span>2</span> млн. грн</div>
+        </div>
+        <div class="charity__icons">
+          <div class="charity__icon">
+            <svg width="40" height="40" fill="none" stroke="#333" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2C7 2 3 6 3 11c0 3.5 2 6.5 5 8v3h8v-3c3-1.5 5-4.5 5-8 0-5-4-9-9-9z"/><path d="M9 17v4M15 17v4M9 21h6" stroke-linecap="round"/></svg>
+            <p>Дрони</p>
+          </div>
+          <div class="charity__icon">
+            <svg width="40" height="40" fill="none" stroke="#333" stroke-width="1.5" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="14" rx="1"/><path d="M9 6V4h6v2M12 10v4" stroke-linecap="round"/></svg>
+            <p>Генератори</p>
+          </div>
+          <div class="charity__icon">
+            <svg width="40" height="40" fill="none" stroke="#333" stroke-width="1.5" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="16" rx="2"/><path d="M12 18v4M9 22h6M10 6h4M10 10h4" stroke-linecap="round"/></svg>
+            <p>Рації</p>
+          </div>
+          <div class="charity__icon">
+            <svg width="40" height="40" fill="none" stroke="#333" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><path d="M3 20c0-4 2.7-7 6-7h6c3.3 0 6 3 6 7" stroke-linecap="round"/></svg>
+            <p>Допомога дітям</p>
+          </div>
+        </div>
+      </div>
+      <div class="charity__photos">
+        <img src="assets/images/charity-photos.png" alt="Charity photos" class="charity__photos-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop">↑</button>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a href="#"><img src="assets/images/logo-white.png" alt="GL.ua" class="footer__logo" /></a>
+        <p>Компанія працює з 2008 року під брендом Глянець. Ми використовуємо для роботи лише власну нерухомість, техніку та сервери. Виконуємо всі замовлення виключно своїми ресурсами, залучаємо до роботи лише штатних працівників. Завдяки цьому нас цінують як надійного партнера та підрядника.</p>
+        <p class="footer__copy">© 2025 Глянець™ — Розробка та підтримка сайтів</p>
+      </div>
+      <div class="footer__col">
+        <h5>Зателефонуйте нам</h5>
+        <a href="tel:0800759759" class="footer__phone">0 (800) 759-759 доб. 103</a>
+        <a href="mailto:order@glyanec.net" class="footer__link">order@glyanec.net</a>
+        <div class="footer__socials">
+          <a href="#" class="footer__soc">f</a>
+          <a href="#" class="footer__soc">&#9679;</a>
+          <a href="#" class="footer__soc">G+</a>
+          <a href="#" class="footer__soc">&#120143;</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h5>Адреса нашого офісу</h5>
+        <address>21016, Україна, м. Вінниця,<br>с. Зарванці,<br><strong>вул. Архітектурна, 5А</strong></address>
+        <a href="#" class="footer__gps">GPS: 49.234384, 28.394405</a>
+      </div>
+      <div class="footer__col">
+        <h5>Наші стартапи</h5>
+        <div class="footer__startups">
+          <img src="assets/images/logo.png" alt="Україна Громад" />
+          <img src="assets/images/logo-white.png" alt="Alternative Commerce" />
+          <span>HELPDESK&#9733;STAR</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
